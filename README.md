@@ -10,6 +10,7 @@ Technologies Used
 - CSS
 
 Project Preview
+![Project Preview](preview.png)
 
 Visit the following website to explore the project:
 

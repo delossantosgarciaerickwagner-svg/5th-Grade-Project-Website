@@ -11,7 +11,7 @@ Technologies Used
 
 Project Preview
 
-Visit the live website:
+Visit the following website to explore the project:
 
 [View A-Proyect](https://delossantosgarciaerickwagner-svg.github.io/5th-Grade-Project-Website/)
 

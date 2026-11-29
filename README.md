@@ -8,7 +8,6 @@ Technologies Used
 
 - HTML
 - CSS
-- JavaScript
 
 Project Preview
 
